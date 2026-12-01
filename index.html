@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raceline Technologies — Modern Software & Cloud Systems</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#" class="logo">Raceline<span>.tech</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact" class="btn btn-sm">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge">Product Engineering &amp; Cloud</span>
+          <h1>Build resilient software at race-day speed.</h1>
+          <p>
+            We design and ship high-throughput web platforms, custom internal tools,
+            and reliable cloud infrastructure for ambitious teams.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Start a Project</a>
+            <a href="#services" class="btn btn-secondary">Explore Services</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <p class="stat-label">Production Uptime SLA</p>
+          <p class="stat-value">99.99%</p>
+          <p class="stat-desc">Automated CI/CD, observability, and zero-downtime releases.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>What We Build</h2>
+          <p>Practical engineering tailored to your roadmap—without bloated agency overhead.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Web Applications</h3>
+            <p>Fast, responsive frontends and clean APIs built for real users and high concurrency.</p>
+          </article>
+          <article class="card">
+            <h3>Custom Software</h3>
+            <p>Workflow tools, client portals, and data pipelines engineered around your operations.</p>
+          </article>
+          <article class="card">
+            <h3>Cloud &amp; Hosting</h3>
+            <p>Containerized deployments, database tuning, and security hardening across modern cloud providers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <h2>Let's Talk About Your Project</h2>
+          <p>
+            Share a few details about what you're building, your timeline, or any technical
+            bottlenecks you want to solve. We typically reply within one business day.
+          </p>
+          <ul class="contact-points">
+            <li><strong>Direct engineering response</strong> — no sales scripts</li>
+            <li><strong>Clear scope &amp; estimates</strong> before work begins</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" action="/api/contact" method="POST">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Alex Morgan" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Work Email</label>
+            <input id="email" name="email" type="email" placeholder="alex@company.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option value="web-development">Web Development</option>
+              <option value="custom-software">Custom Software</option>
+              <option value="cloud-hosting">Cloud &amp; Hosting</option>
+              <option value="general">General Inquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell us briefly about what you need..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Raceline Technologies. All rights reserved.</p>
+      <a href="#contact">Get in touch</a>
+    </div>
+  </footer>
+</body>
+</html>
